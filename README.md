@@ -49,18 +49,6 @@ Full brief: [PRODUCT-BRIEF.md](PRODUCT-BRIEF.md).
 
 React 19 · TypeScript · Vite · Tailwind CSS v4 · Motion · MediaPipe Tasks Vision · ElevenLabs (pre-generated voice) · Vercel
 
-## Run locally
-
-```bash
-npm install
-npm run dev          # laptop: http://localhost:5173
-npm run dev:phone    # phone on same Wi-Fi (https, needed for the camera)
-```
-
-Add `?debug` to the URL for the raw tracking view (skeleton, angles, fps), `?lab` for the Test lab
-(hear every voice line and play simulated sets without exercising), and `?model=lite` or `?model=full`
-to force a model.
-
 ## Project docs
 
 - [PRODUCT-BRIEF.md](PRODUCT-BRIEF.md): who it's for, the problem, MVP, metrics
