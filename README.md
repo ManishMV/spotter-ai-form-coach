@@ -12,7 +12,6 @@ browser. There's no app or account, and your video never leaves your phone.
 I've written more about this project, from the problem to testing it with real users, here:
 **[Spotter case study](https://manishmv-portfolio.vercel.app/spotter.html)**
 
-
 ## Why
 
 Most people who train without a personal trainer learn form from YouTube, and nobody checks
