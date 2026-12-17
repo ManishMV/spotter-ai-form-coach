@@ -7,6 +7,11 @@ browser. There's no app or account, and your video never leaves your phone.
 
 *Note: As a PM, I built this using Claude Code.*
 
+## Case study
+
+I've written more about this project, from the problem to testing it with real users, here:
+**[Spotter case study](https://manishmv-portfolio.vercel.app/spotter.html)**
+
 > 🚧 v1 in progress (target: Nov 20, 2026). Pose tracking, the full UI and research-based squat
 > counting are in place. Push-ups, spoken form cues and voice feedback are next. See [PLAN.md](PLAN.md).
 
