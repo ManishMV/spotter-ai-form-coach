@@ -12,9 +12,6 @@ browser. There's no app or account, and your video never leaves your phone.
 I've written more about this project, from the problem to testing it with real users, here:
 **[Spotter case study](https://manishmv-portfolio.vercel.app/spotter.html)**
 
-> v1 is live. Squats and push-ups, live rep counting, spoken form cues with four coach voices, and a
-> distance guide for set-up. Tested with 20+ people, and every rule change is checked against a labelled
-> set of test clips first ([docs/EVALS.md](docs/EVALS.md)). See [PLAN.md](PLAN.md) for what's next.
 
 ## Why
 
